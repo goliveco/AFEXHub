@@ -1,0 +1,71 @@
+/*
+Theme Name: AFEX Hub
+Theme URI: https://afexhub.co.ke/
+Description: Custom theme for AFEX Hub — Kenya's university admissions & SAT strategy firm. Implements the "AFEX Lead SAT" landing design as a front-page template, with shared nav/footer and a cinematic hero.
+Author: AFEX Hub
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.5
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: afexhub
+*/
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #fff; overflow-x: clip; font-family: 'Plus Jakarta Sans', sans-serif; color: #0C1024; }
+a { color: inherit; }
+
+.afx-page { font-family: 'Plus Jakarta Sans', sans-serif; color: #0C1024; background: #fff; }
+
+@keyframes afexIn { from { opacity: 0; } to { opacity: 1; } }
+[data-afex-enter] { animation: afexIn .55s ease both; }
+@media (prefers-reduced-motion: reduce) { [data-afex-enter] { animation: none; } }
+
+/* ---- shared nav ---- */
+.afx-nav { position: absolute; top: 0; left: 0; right: 0; z-index: 90; }
+.afx-nav--solid { position: static; background: #05084F; }
+.afx-nav-inner { max-width: 1240px; margin: 0 auto; padding: 26px 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.afx-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.afx-brand img { width: 40px; height: 40px; border-radius: 10px; object-fit: cover; background: #fff; }
+.afx-brand span { font-size: 20px; font-weight: 800; letter-spacing: -.5px; color: #fff; }
+.afx-links { display: flex; align-items: center; gap: 30px; list-style: none; margin: 0; padding: 0; }
+.afx-links li { margin: 0; }
+.afx-links a { text-decoration: none; color: rgba(255,255,255,.86); font-size: 15.5px; font-weight: 600; }
+.afx-links a:hover { color: #fff; }
+.afx-links .current-menu-item > a, .afx-links a[aria-current="page"] { color: #C7FE11; }
+.afx-nav-cta { text-decoration: none; background: #C7FE11; color: #0C1024; font-size: 14.5px; font-weight: 800; padding: 12px 22px; border-radius: 40px; white-space: nowrap; }
+.afx-burger { display: none; background: none; border: 1.5px solid rgba(255,255,255,.5); border-radius: 12px; width: 46px; height: 44px; cursor: pointer; color: #fff; align-items: center; justify-content: center; }
+.afx-burger span { display: block; width: 20px; height: 2px; background: #fff; position: relative; }
+.afx-burger span::before, .afx-burger span::after { content: ""; position: absolute; left: 0; width: 20px; height: 2px; background: #fff; }
+.afx-burger span::before { top: -6px; } .afx-burger span::after { top: 6px; }
+.afx-mobile { display: none; position: absolute; top: 84px; left: 16px; right: 16px; background: #05084F; border: 1px solid rgba(255,255,255,.14); border-radius: 18px; padding: 14px; z-index: 95; box-shadow: 0 30px 60px -20px rgba(0,0,0,.6); }
+.afx-mobile.open { display: block; }
+.afx-mobile ul { list-style: none; margin: 0; padding: 0; }
+.afx-mobile a { display: block; text-decoration: none; color: #E3E6F5; font-size: 16px; font-weight: 600; padding: 13px 14px; border-radius: 12px; }
+.afx-mobile a:hover { background: rgba(255,255,255,.06); }
+.afx-mobile .afx-nav-cta { display: block; text-align: center; margin-top: 8px; }
+
+@media (max-width: 980px) {
+  [data-r="two"], [data-r="svcrow"] { grid-template-columns: 1fr !important; }
+  [data-r="svcrow"] > div { order: 0 !important; }
+  [data-afex-enter] h1 { font-size: 50px !important; letter-spacing: -1.4px !important; }
+}
+@media (max-width: 860px) {
+  [data-r="c3"] { grid-template-columns: 1fr !important; }
+  .afx-links, .afx-nav-inner > .afx-nav-cta { display: none; }
+  .afx-burger { display: flex; }
+}
+@media (max-width: 640px) {
+  [data-r="c4"] { grid-template-columns: 1fr 1fr !important; }
+  [data-r="form2"] { grid-template-columns: 1fr !important; }
+  [data-pad] { padding-left: 22px !important; padding-right: 22px !important; }
+  [data-afex-enter] h1 { font-size: 38px !important; letter-spacing: -1px !important; }
+  [data-afex-enter] h2 { font-size: 28px !important; letter-spacing: -.6px !important; }
+  [data-afex-enter] h3 { font-size: 23px !important; }
+  [data-r="herostats"] { gap: 26px !important; }
+  [data-r="herostats"] > div { min-width: 80px; }
+}
+@keyframes afexscroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+[data-marquee]:hover [data-track] { animation-play-state: paused; }
+::selection { background: #C7FE11; color: #0C1024; }
