@@ -38,3 +38,29 @@ class). It is kept for reference; `index.html` is the resolved, deployable outpu
 
 Photographic imagery currently loads from `afexhub.co.ke`; swap to local copies
 under `uploads/` before going fully self-hosted.
+
+## Elementor templates
+
+`elementor/` contains native-widget Elementor page templates converted from the
+static HTML, plus import instructions — see `elementor/README.md`.
+
+## Claude Code on the web — required network allowlist
+
+Claude Code cloud sessions run behind a security proxy that only permits hosts on
+the environment's **egress allowlist**. To let a session reach the live site or
+WordPress (fetch pages, run the WordPress MCP server, etc.), the environment must
+allow these domains. Without them, requests fail with `403 / Host not in allowlist`.
+
+Add via the web UI: **environment (cloud icon) → settings → Network access →
+Custom → Allowed domains**, then check *"Also include default list of common
+package managers"* so `npx`/`npm` still work:
+
+```
+golive.co.ke
+afexhub.co.ke
+*.afexhub.co.ke
+```
+
+Changing allowed hosts rebuilds the environment, so start a fresh session for it
+to take effect. (This is an environment setting — it cannot be changed from
+inside a running session.)
