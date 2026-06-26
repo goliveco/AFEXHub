@@ -1,0 +1,4670 @@
+{
+  "content": [
+    {
+      "id": "f0f3000f",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": "full",
+        "height": "min-height",
+        "custom_height": {
+          "unit": "vh",
+          "size": 88,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://www.afexhub.co.ke/backup2026/wp-content/uploads/2026/05/Fat_African-American_Student_In_Library_original_371366-2048x1365.jpg",
+          "id": ""
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(3,5,40,0.93)",
+        "background_overlay_color_b": "rgba(3,5,40,0.12)",
+        "background_overlay_gradient_angle": {
+          "unit": "deg",
+          "size": 90,
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "104",
+          "right": "32",
+          "bottom": "56",
+          "left": "32",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "f0f3000e",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "f0f20000",
+              "elType": "widget",
+              "settings": {
+                "title": "Where Big Dreams Meet Trusted Guidance",
+                "header_size": "div",
+                "align": "left",
+                "title_color": "#C7FE11",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 23,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f20001",
+              "elType": "widget",
+              "settings": {
+                "title": "Your Trusted Gateway to World Class Education",
+                "header_size": "h1",
+                "align": "left",
+                "title_color": "#fff",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 70,
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -2.4,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "22",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f20002",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>From choosing the right path to securing world-class opportunities, we support students and families every step of the way.</p>",
+                "text_color": "#D7DAF0",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "34",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "f0f20003",
+              "elType": "widget",
+              "settings": {
+                "text": "Book a Consultation →",
+                "link": {
+                  "url": "consultation.html",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "align": "left",
+                "background_color": "#C7FE11",
+                "button_text_color": "#0C1024",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "44",
+                  "right": "44",
+                  "bottom": "44",
+                  "left": "44",
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "30",
+                  "bottom": "16",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_font_weight": "700"
+              },
+              "elements": [],
+              "widgetType": "button"
+            },
+            {
+              "id": "f0f3000d",
+              "elType": "section",
+              "settings": {
+                "layout": "full_width",
+                "content_width": "full",
+                "_margin": {
+                  "unit": "px",
+                  "top": "54",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "gap": "wide",
+                "structure": "30"
+              },
+              "elements": [
+                {
+                  "id": "f0f20006",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 25
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f20004",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "$32M+",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#fff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 38,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": -2,
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "10",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f20005",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>In scholarships secured</p>",
+                        "text_color": "#B7BBE0",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "f0f30009",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 25
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f20007",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "300+",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#fff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 38,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": -2,
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "10",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f30008",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Ivy &amp; elite admissions</p>",
+                        "text_color": "#B7BBE0",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "f0f3000c",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 25
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f3000a",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "95%",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#fff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 38,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": -2,
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "10",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f3000b",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Programme success rate</p>",
+                        "text_color": "#B7BBE0",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "f0f30013",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 1240,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "#ECEEF6",
+        "padding": {
+          "unit": "px",
+          "top": "42",
+          "right": "32",
+          "bottom": "40",
+          "left": "32",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "f0f30012",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "f0f30010",
+              "elType": "widget",
+              "settings": {
+                "title": "WHERE OUR STUDENTS EARN THEIR PLACES",
+                "header_size": "div",
+                "align": "center",
+                "title_color": "#9BA0B8",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2.5,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "30",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f30011",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Harvard&nbsp;&nbsp;•&nbsp;&nbsp;Princeton&nbsp;&nbsp;•&nbsp;&nbsp;Yale&nbsp;&nbsp;•&nbsp;&nbsp;Columbia&nbsp;&nbsp;•&nbsp;&nbsp;Stanford&nbsp;&nbsp;•&nbsp;&nbsp;Cornell&nbsp;&nbsp;•&nbsp;&nbsp;NYU&nbsp;&nbsp;•&nbsp;&nbsp;U. of Toronto&nbsp;&nbsp;•&nbsp;&nbsp;McGill&nbsp;&nbsp;•&nbsp;&nbsp;Georgetown&nbsp;&nbsp;•&nbsp;&nbsp;Bryn Mawr&nbsp;&nbsp;•&nbsp;&nbsp;Bucknell</p>",
+                "text_color": "#9BA0B8",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "f0f30025",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 1240,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#05084F",
+        "padding": {
+          "unit": "px",
+          "top": "74",
+          "right": "32",
+          "bottom": "74",
+          "left": "32",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "f0f30024",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "f0f30014",
+              "elType": "widget",
+              "settings": {
+                "title": "THE NUMBERS DON'T LIE",
+                "header_size": "div",
+                "align": "left",
+                "title_color": "#C7FE11",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "14",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f30015",
+              "elType": "widget",
+              "settings": {
+                "title": "East Africa's most trusted admissions firm.",
+                "header_size": "h2",
+                "align": "left",
+                "title_color": "#fff",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 44,
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.05,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1.2,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "18",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f30016",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Seven years guiding students through the most competitive admissions cycles in history — with financial aid built into every application from day one.</p>",
+                "text_color": "#B7BBE0",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 17,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "42",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "f0f30023",
+              "elType": "section",
+              "settings": {
+                "layout": "full_width",
+                "content_width": "full",
+                "gap": "wide",
+                "structure": "40"
+              },
+              "elements": [
+                {
+                  "id": "f0f30019",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 25,
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "2",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "border_color": "rgba(199,254,17,.6)",
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f30017",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "$32M+",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#fff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 52,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": -2,
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "10",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f30018",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>In scholarships secured</p>",
+                        "text_color": "#B7BBE0",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "f0f3001c",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 25,
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "2",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "border_color": "rgba(199,254,17,.6)",
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f3001a",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "300+",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#fff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 52,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": -2,
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "10",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f3001b",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Ivy &amp; elite admissions</p>",
+                        "text_color": "#B7BBE0",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "f0f3001f",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 25,
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "2",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "border_color": "rgba(199,254,17,.6)",
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f3001d",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "95%",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#fff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 52,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": -2,
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "10",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f3001e",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Programme success rate</p>",
+                        "text_color": "#B7BBE0",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "f0f30022",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 25,
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "2",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "border_color": "rgba(199,254,17,.6)",
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f30020",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "300+",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#fff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 52,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": -2,
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "10",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f30021",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Students since 2018</p>",
+                        "text_color": "#B7BBE0",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "f0f3002a",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 1240,
+          "sizes": []
+        },
+        "background_color": "#ffffff",
+        "background_background": "classic",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "32",
+          "bottom": "30",
+          "left": "32",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "f0f30029",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "f0f30026",
+              "elType": "widget",
+              "settings": {
+                "title": "WHAT WE DO",
+                "header_size": "div",
+                "align": "center",
+                "title_color": "#0000A8",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "14",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f30027",
+              "elType": "widget",
+              "settings": {
+                "title": "Three services. One path in.",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#0C1024",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 48,
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.04,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1.5,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "18",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f30028",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Every student moves through one connected system — from a first score to a final offer.</p>",
+                "text_color": "#565B73",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 19,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "f0f40037",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 1240,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://www.afexhub.co.ke/backup2026/wp-content/uploads/2026/05/Guy_In_Library_original_377530-scaled.jpg",
+          "id": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(5,8,79,0.92)",
+        "border_radius": {
+          "unit": "px",
+          "top": "28",
+          "right": "28",
+          "bottom": "28",
+          "left": "28",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "34",
+          "right": "34",
+          "bottom": "34",
+          "left": "34",
+          "isLinked": false
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "34",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "wide"
+      },
+      "elements": [
+        {
+          "id": "f0f3002c",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_image": {
+              "url": "https://www.afexhub.co.ke/backup2026/wp-content/uploads/2026/05/Guy_In_Library_original_377530-scaled.jpg",
+              "id": ""
+            },
+            "background_size": "cover",
+            "background_position": "center center",
+            "border_radius": {
+              "unit": "px",
+              "top": "20",
+              "right": "20",
+              "bottom": "20",
+              "left": "20",
+              "isLinked": true
+            },
+            "min_height": {
+              "unit": "px",
+              "size": 280,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "f0f3002b",
+              "elType": "widget",
+              "settings": {
+                "title": "01",
+                "header_size": "div",
+                "align": "left",
+                "title_color": "#0000A8",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "typography_font_weight": "800"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "f0f40036",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50
+          },
+          "elements": [
+            {
+              "id": "f0f3002d",
+              "elType": "widget",
+              "settings": {
+                "title": "SAT TEST PREP",
+                "header_size": "div",
+                "align": "left",
+                "title_color": "#C7FE11",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "10",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f3002e",
+              "elType": "widget",
+              "settings": {
+                "title": "SAT Performance Program",
+                "header_size": "h3",
+                "align": "left",
+                "title_color": "#fff",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 34,
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.05,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "14",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f3002f",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Diagnostic-driven coaching that turns a starting score into an offer-winning one.</p>",
+                "text_color": "#C8CBEA",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "22",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "f0f40034",
+              "elType": "widget",
+              "settings": {
+                "view": "traditional",
+                "icon_list": [
+                  {
+                    "text": "Full diagnostic assessment",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "f0f40030"
+                  },
+                  {
+                    "text": "Instructor-led Math + R/W",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "f0f40031"
+                  },
+                  {
+                    "text": "Timed practice-test suite",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "f0f40032"
+                  },
+                  {
+                    "text": "Test-day performance coaching",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "f0f40033"
+                  }
+                ],
+                "icon_color": "#C7FE11",
+                "text_color": "#E3E6F5",
+                "icon_typography_typography": "custom",
+                "icon_typography_font_family": "Plus Jakarta Sans",
+                "icon_typography_font_size": {
+                  "unit": "px",
+                  "size": 15.5,
+                  "sizes": []
+                },
+                "icon_typography_font_weight": "500",
+                "space_between": {
+                  "unit": "px",
+                  "size": 11,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "28",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "icon-list"
+            },
+            {
+              "id": "f0f40035",
+              "elType": "widget",
+              "settings": {
+                "text": "Explore SAT Prep →",
+                "link": {
+                  "url": "students.html#sat",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "align": "left",
+                "background_color": "#C7FE11",
+                "button_text_color": "#0C1024",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "44",
+                  "right": "44",
+                  "bottom": "44",
+                  "left": "44",
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "30",
+                  "bottom": "16",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "700"
+              },
+              "elements": [],
+              "widgetType": "button"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "f0f40044",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 1240,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://www.afexhub.co.ke/backup2026/wp-content/uploads/2026/05/African-American_Student_In_Library_original_552888-scaled.jpg",
+          "id": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(5,8,79,0.92)",
+        "border_radius": {
+          "unit": "px",
+          "top": "28",
+          "right": "28",
+          "bottom": "28",
+          "left": "28",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "34",
+          "right": "34",
+          "bottom": "34",
+          "left": "34",
+          "isLinked": false
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "34",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "wide"
+      },
+      "elements": [
+        {
+          "id": "f0f40039",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_image": {
+              "url": "https://www.afexhub.co.ke/backup2026/wp-content/uploads/2026/05/African-American_Student_In_Library_original_552888-scaled.jpg",
+              "id": ""
+            },
+            "background_size": "cover",
+            "background_position": "center center",
+            "border_radius": {
+              "unit": "px",
+              "top": "20",
+              "right": "20",
+              "bottom": "20",
+              "left": "20",
+              "isLinked": true
+            },
+            "min_height": {
+              "unit": "px",
+              "size": 280,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "f0f40038",
+              "elType": "widget",
+              "settings": {
+                "title": "02",
+                "header_size": "div",
+                "align": "left",
+                "title_color": "#0000A8",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "typography_font_weight": "800"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "f0f40043",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50
+          },
+          "elements": [
+            {
+              "id": "f0f4003a",
+              "elType": "widget",
+              "settings": {
+                "title": "UNIVERSITY APPLICATION",
+                "header_size": "div",
+                "align": "left",
+                "title_color": "#C7FE11",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "10",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f4003b",
+              "elType": "widget",
+              "settings": {
+                "title": "University Admissions Strategy",
+                "header_size": "h3",
+                "align": "left",
+                "title_color": "#fff",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 34,
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.05,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "14",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f4003c",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>A tailored roadmap and relentless advocacy — from your first draft to your final offer.</p>",
+                "text_color": "#C8CBEA",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "22",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "f0f40041",
+              "elType": "widget",
+              "settings": {
+                "view": "traditional",
+                "icon_list": [
+                  {
+                    "text": "School selection for 12 institutions",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "f0f4003d"
+                  },
+                  {
+                    "text": "Essay development &amp; coaching",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "f0f4003e"
+                  },
+                  {
+                    "text": "Interview preparation",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "f0f4003f"
+                  },
+                  {
+                    "text": "Scholarship &amp; aid strategy",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "f0f40040"
+                  }
+                ],
+                "icon_color": "#C7FE11",
+                "text_color": "#E3E6F5",
+                "icon_typography_typography": "custom",
+                "icon_typography_font_family": "Plus Jakarta Sans",
+                "icon_typography_font_size": {
+                  "unit": "px",
+                  "size": 15.5,
+                  "sizes": []
+                },
+                "icon_typography_font_weight": "500",
+                "space_between": {
+                  "unit": "px",
+                  "size": 11,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "28",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "icon-list"
+            },
+            {
+              "id": "f0f40042",
+              "elType": "widget",
+              "settings": {
+                "text": "Explore Admissions →",
+                "link": {
+                  "url": "students.html#admissions",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "align": "left",
+                "background_color": "#C7FE11",
+                "button_text_color": "#0C1024",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "44",
+                  "right": "44",
+                  "bottom": "44",
+                  "left": "44",
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "30",
+                  "bottom": "16",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "700"
+              },
+              "elements": [],
+              "widgetType": "button"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "f0f40051",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 1240,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://www.afexhub.co.ke/backup2026/wp-content/uploads/2026/05/Smart_African_Student_Posing_At._original_602026-scaled.jpg",
+          "id": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(5,8,79,0.92)",
+        "border_radius": {
+          "unit": "px",
+          "top": "28",
+          "right": "28",
+          "bottom": "28",
+          "left": "28",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "34",
+          "right": "34",
+          "bottom": "34",
+          "left": "34",
+          "isLinked": false
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "34",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "wide"
+      },
+      "elements": [
+        {
+          "id": "f0f40046",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_image": {
+              "url": "https://www.afexhub.co.ke/backup2026/wp-content/uploads/2026/05/Smart_African_Student_Posing_At._original_602026-scaled.jpg",
+              "id": ""
+            },
+            "background_size": "cover",
+            "background_position": "center center",
+            "border_radius": {
+              "unit": "px",
+              "top": "20",
+              "right": "20",
+              "bottom": "20",
+              "left": "20",
+              "isLinked": true
+            },
+            "min_height": {
+              "unit": "px",
+              "size": 280,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "f0f40045",
+              "elType": "widget",
+              "settings": {
+                "title": "03",
+                "header_size": "div",
+                "align": "left",
+                "title_color": "#0000A8",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "typography_font_weight": "800"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "f0f40050",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50
+          },
+          "elements": [
+            {
+              "id": "f0f40047",
+              "elType": "widget",
+              "settings": {
+                "title": "EDUCATION CONSULTANCY",
+                "header_size": "div",
+                "align": "left",
+                "title_color": "#C7FE11",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "10",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f40048",
+              "elType": "widget",
+              "settings": {
+                "title": "Strategic Education Consultation",
+                "header_size": "h3",
+                "align": "left",
+                "title_color": "#fff",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 34,
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.05,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "14",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f40049",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>A 60–90 minute expert session that maps the path from where you are to where you want to be.</p>",
+                "text_color": "#C8CBEA",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "22",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "f0f4004e",
+              "elType": "widget",
+              "settings": {
+                "view": "traditional",
+                "icon_list": [
+                  {
+                    "text": "Academic profile review",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "f0f4004a"
+                  },
+                  {
+                    "text": "Target-school assessment",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "f0f4004b"
+                  },
+                  {
+                    "text": "SAT strategy &amp; timeline",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "f0f4004c"
+                  },
+                  {
+                    "text": "Personalised action plan",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    },
+                    "_id": "f0f4004d"
+                  }
+                ],
+                "icon_color": "#C7FE11",
+                "text_color": "#E3E6F5",
+                "icon_typography_typography": "custom",
+                "icon_typography_font_family": "Plus Jakarta Sans",
+                "icon_typography_font_size": {
+                  "unit": "px",
+                  "size": 15.5,
+                  "sizes": []
+                },
+                "icon_typography_font_weight": "500",
+                "space_between": {
+                  "unit": "px",
+                  "size": 11,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "28",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "icon-list"
+            },
+            {
+              "id": "f0f4004f",
+              "elType": "widget",
+              "settings": {
+                "text": "Book a Consultation →",
+                "link": {
+                  "url": "consultation.html",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "align": "left",
+                "background_color": "#C7FE11",
+                "button_text_color": "#0C1024",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "44",
+                  "right": "44",
+                  "bottom": "44",
+                  "left": "44",
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "30",
+                  "bottom": "16",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "700"
+              },
+              "elements": [],
+              "widgetType": "button"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "f0f40066",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 1240,
+          "sizes": []
+        },
+        "background_color": "#F4F6FF",
+        "background_background": "classic",
+        "padding": {
+          "unit": "px",
+          "top": "84",
+          "right": "32",
+          "bottom": "84",
+          "left": "32",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "f0f40065",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "f0f40052",
+              "elType": "widget",
+              "settings": {
+                "title": "THE PROCESS",
+                "header_size": "div",
+                "align": "left",
+                "title_color": "#0000A8",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "14",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f40053",
+              "elType": "widget",
+              "settings": {
+                "title": "From where you are to where you want to be.",
+                "header_size": "h2",
+                "align": "left",
+                "title_color": "#0C1024",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 44,
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.05,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1.2,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "44",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f40064",
+              "elType": "section",
+              "settings": {
+                "layout": "full_width",
+                "content_width": "full",
+                "gap": "extended",
+                "structure": "40"
+              },
+              "elements": [
+                {
+                  "id": "f0f40057",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 25,
+                    "background_background": "classic",
+                    "background_color": "#ffffff",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#ECEEF6",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "20",
+                      "bottom": "20",
+                      "left": "20",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "26",
+                      "right": "24",
+                      "bottom": "26",
+                      "left": "24",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f40054",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "STEP 01",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#0000A8",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "18",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f40055",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Book a Consultation",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#0C1024",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": -0.4,
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "10",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f40056",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Meet a senior consultant who reviews your profile and maps an honest plan.</p>",
+                        "text_color": "#565B73",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "f0f4005b",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 25,
+                    "background_background": "classic",
+                    "background_color": "#ffffff",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#ECEEF6",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "20",
+                      "bottom": "20",
+                      "left": "20",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "26",
+                      "right": "24",
+                      "bottom": "26",
+                      "left": "24",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f40058",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "STEP 02",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#0000A8",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "18",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f40059",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Profile &amp; Strategy",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#0C1024",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": -0.4,
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "10",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f4005a",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>A deep audit becomes your school list, positioning, and application timeline.</p>",
+                        "text_color": "#565B73",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "f0f4005f",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 25,
+                    "background_background": "classic",
+                    "background_color": "#ffffff",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#ECEEF6",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "20",
+                      "bottom": "20",
+                      "left": "20",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "26",
+                      "right": "24",
+                      "bottom": "26",
+                      "left": "24",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f4005c",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "STEP 03",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#0000A8",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "18",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f4005d",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Application &amp; Essays",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#0C1024",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": -0.4,
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "10",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f4005e",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>We refine every essay and short answer until each word earns its place.</p>",
+                        "text_color": "#565B73",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "f0f40063",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": 25,
+                    "background_background": "classic",
+                    "background_color": "#ffffff",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#ECEEF6",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "20",
+                      "bottom": "20",
+                      "left": "20",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "26",
+                      "right": "24",
+                      "bottom": "26",
+                      "left": "24",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f40060",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "STEP 04",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#0000A8",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "18",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f40061",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Offers, Aid &amp; Enrolment",
+                        "header_size": "div",
+                        "align": "left",
+                        "title_color": "#0C1024",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "700",
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": -0.4,
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "10",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "f0f40062",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Compare aid packages, appeal waitlists, and decide with full clarity.</p>",
+                        "text_color": "#565B73",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "f0f50086",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 1240,
+          "sizes": []
+        },
+        "background_color": "#ffffff",
+        "background_background": "classic",
+        "padding": {
+          "unit": "px",
+          "top": "88",
+          "right": "32",
+          "bottom": "88",
+          "left": "32",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "f0f50085",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "f0f40067",
+              "elType": "widget",
+              "settings": {
+                "title": "STUDENT OUTCOMES",
+                "header_size": "div",
+                "align": "center",
+                "title_color": "#0000A8",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "14",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f40068",
+              "elType": "widget",
+              "settings": {
+                "title": "They got in. You can too.",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#0C1024",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 48,
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.04,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1.5,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "48",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f50084",
+              "elType": "section",
+              "settings": {
+                "layout": "full_width",
+                "content_width": "full",
+                "gap": "extended",
+                "structure": "30"
+              },
+              "elements": [
+                {
+                  "id": "f0f40071",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": 33.333,
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#ECEEF6",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f4006b",
+                      "elType": "section",
+                      "settings": {
+                        "layout": "full_width",
+                        "content_width": "full",
+                        "background_background": "classic",
+                        "background_image": {
+                          "url": "https://www.afexhub.co.ke/backup2026/wp-content/uploads/2026/05/African-American_Student_In_Library_original_552888-scaled.jpg",
+                          "id": ""
+                        },
+                        "background_size": "cover",
+                        "background_position": "center center",
+                        "min_height": {
+                          "unit": "px",
+                          "size": 190,
+                          "sizes": []
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "16",
+                          "right": "16",
+                          "bottom": "16",
+                          "left": "16",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "f0f4006a",
+                          "elType": "column",
+                          "settings": {
+                            "_column_size": 100,
+                            "_inline_size": null
+                          },
+                          "elements": [
+                            {
+                              "id": "f0f40069",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "Accepted to Princeton",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#fff",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 12,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "700"
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            }
+                          ],
+                          "isInner": false
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "f0f40070",
+                      "elType": "section",
+                      "settings": {
+                        "layout": "full_width",
+                        "content_width": "full",
+                        "padding": {
+                          "unit": "px",
+                          "top": "24",
+                          "right": "24",
+                          "bottom": "24",
+                          "left": "24",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "f0f4006f",
+                          "elType": "column",
+                          "settings": {
+                            "_column_size": 100,
+                            "_inline_size": null
+                          },
+                          "elements": [
+                            {
+                              "id": "f0f4006c",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "1320 → 1500 SAT",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#0000A8",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 12,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "700",
+                                "_margin": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "16",
+                                  "left": "0",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            },
+                            {
+                              "id": "f0f4006d",
+                              "elType": "widget",
+                              "settings": {
+                                "editor": "<p>“AFEX prepped me with lessons and materials that gave me the concepts to ace the test. I came on the brink of giving up — and left with a 1500.”</p>",
+                                "text_color": "#2B2F45",
+                                "align": "left",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 16,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "500",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": 1.55,
+                                  "sizes": []
+                                },
+                                "_margin": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "20",
+                                  "left": "0",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "text-editor"
+                            },
+                            {
+                              "id": "f0f4006e",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "Whitney Njogu",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#0C1024",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 16,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "800"
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            }
+                          ],
+                          "isInner": false
+                        }
+                      ],
+                      "isInner": true
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "f0f4007a",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": 33.333,
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#ECEEF6",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f40074",
+                      "elType": "section",
+                      "settings": {
+                        "layout": "full_width",
+                        "content_width": "full",
+                        "background_background": "classic",
+                        "background_image": {
+                          "url": "https://www.afexhub.co.ke/backup2026/wp-content/uploads/2026/05/Guy_In_Library_original_377530-scaled.jpg",
+                          "id": ""
+                        },
+                        "background_size": "cover",
+                        "background_position": "center center",
+                        "min_height": {
+                          "unit": "px",
+                          "size": 190,
+                          "sizes": []
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "16",
+                          "right": "16",
+                          "bottom": "16",
+                          "left": "16",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "f0f40073",
+                          "elType": "column",
+                          "settings": {
+                            "_column_size": 100,
+                            "_inline_size": null
+                          },
+                          "elements": [
+                            {
+                              "id": "f0f40072",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "Accepted to Bucknell",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#fff",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 12,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "700"
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            }
+                          ],
+                          "isInner": false
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "f0f40079",
+                      "elType": "section",
+                      "settings": {
+                        "layout": "full_width",
+                        "content_width": "full",
+                        "padding": {
+                          "unit": "px",
+                          "top": "24",
+                          "right": "24",
+                          "bottom": "24",
+                          "left": "24",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "f0f40078",
+                          "elType": "column",
+                          "settings": {
+                            "_column_size": 100,
+                            "_inline_size": null
+                          },
+                          "elements": [
+                            {
+                              "id": "f0f40075",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "Full application support",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#0000A8",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 12,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "700",
+                                "_margin": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "16",
+                                  "left": "0",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            },
+                            {
+                              "id": "f0f40076",
+                              "elType": "widget",
+                              "settings": {
+                                "editor": "<p>“I didn’t know much about applying to the US or Canada. AFEX guided me through school selection and essays until I secured my place.”</p>",
+                                "text_color": "#2B2F45",
+                                "align": "left",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 16,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "500",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": 1.55,
+                                  "sizes": []
+                                },
+                                "_margin": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "20",
+                                  "left": "0",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "text-editor"
+                            },
+                            {
+                              "id": "f0f40077",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "Jackeline Masetu",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#0C1024",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 16,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "800"
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            }
+                          ],
+                          "isInner": false
+                        }
+                      ],
+                      "isInner": true
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "f0f50083",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": 33.333,
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#ECEEF6",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f5007d",
+                      "elType": "section",
+                      "settings": {
+                        "layout": "full_width",
+                        "content_width": "full",
+                        "background_background": "classic",
+                        "background_image": {
+                          "url": "https://www.afexhub.co.ke/backup2026/wp-content/uploads/2026/05/Smart_African_Student_Posing_At._original_602026-scaled.jpg",
+                          "id": ""
+                        },
+                        "background_size": "cover",
+                        "background_position": "center center",
+                        "min_height": {
+                          "unit": "px",
+                          "size": 190,
+                          "sizes": []
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "16",
+                          "right": "16",
+                          "bottom": "16",
+                          "left": "16",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "f0f5007c",
+                          "elType": "column",
+                          "settings": {
+                            "_column_size": 100,
+                            "_inline_size": null
+                          },
+                          "elements": [
+                            {
+                              "id": "f0f5007b",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "Accepted to Bryn Mawr",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#fff",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 12,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "700"
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            }
+                          ],
+                          "isInner": false
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "f0f50082",
+                      "elType": "section",
+                      "settings": {
+                        "layout": "full_width",
+                        "content_width": "full",
+                        "padding": {
+                          "unit": "px",
+                          "top": "24",
+                          "right": "24",
+                          "bottom": "24",
+                          "left": "24",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "f0f50081",
+                          "elType": "column",
+                          "settings": {
+                            "_column_size": 100,
+                            "_inline_size": null
+                          },
+                          "elements": [
+                            {
+                              "id": "f0f5007e",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "Early-deadline strategy",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#0000A8",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 12,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "700",
+                                "_margin": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "16",
+                                  "left": "0",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            },
+                            {
+                              "id": "f0f5007f",
+                              "elType": "widget",
+                              "settings": {
+                                "editor": "<p>“The milestones and early deadlines they set meant I never rushed — which greatly contributed to my acceptance.”</p>",
+                                "text_color": "#2B2F45",
+                                "align": "left",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 16,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "500",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": 1.55,
+                                  "sizes": []
+                                },
+                                "_margin": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "20",
+                                  "left": "0",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "text-editor"
+                            },
+                            {
+                              "id": "f0f50080",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "Purity Wanjiku",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#0C1024",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 16,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "800"
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            }
+                          ],
+                          "isInner": false
+                        }
+                      ],
+                      "isInner": true
+                    }
+                  ],
+                  "isInner": false
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "f0f500a2",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 1240,
+          "sizes": []
+        },
+        "background_color": "#F4F6FF",
+        "background_background": "classic",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "32",
+          "bottom": "80",
+          "left": "32",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "f0f500a1",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "f0f50087",
+              "elType": "widget",
+              "settings": {
+                "title": "News &amp; articles",
+                "header_size": "h2",
+                "align": "left",
+                "title_color": "#0C1024",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 40,
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1.2,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "40",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f500a0",
+              "elType": "section",
+              "settings": {
+                "layout": "full_width",
+                "content_width": "full",
+                "gap": "extended",
+                "structure": "30"
+              },
+              "elements": [
+                {
+                  "id": "f0f5008f",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": 33.333,
+                    "background_background": "classic",
+                    "background_color": "#ffffff",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#ECEEF6",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "20",
+                      "bottom": "20",
+                      "left": "20",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f50089",
+                      "elType": "section",
+                      "settings": {
+                        "layout": "full_width",
+                        "content_width": "full",
+                        "background_background": "classic",
+                        "background_image": {
+                          "url": "https://www.afexhub.co.ke/backup2026/wp-content/uploads/2026/05/Fat_African-American_Student_In_Library_original_371366-2048x1365.jpg",
+                          "id": ""
+                        },
+                        "background_size": "cover",
+                        "background_position": "center center",
+                        "min_height": {
+                          "unit": "px",
+                          "size": 180,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "f0f50088",
+                          "elType": "column",
+                          "settings": {
+                            "_column_size": 100,
+                            "_inline_size": null
+                          },
+                          "elements": [],
+                          "isInner": false
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "f0f5008e",
+                      "elType": "section",
+                      "settings": {
+                        "layout": "full_width",
+                        "content_width": "full",
+                        "padding": {
+                          "unit": "px",
+                          "top": "22",
+                          "right": "22",
+                          "bottom": "22",
+                          "left": "22",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "f0f5008d",
+                          "elType": "column",
+                          "settings": {
+                            "_column_size": 100,
+                            "_inline_size": null
+                          },
+                          "elements": [
+                            {
+                              "id": "f0f5008a",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "February 10, 2026",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#9BA0B8",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 13,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "600",
+                                "_margin": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "10",
+                                  "left": "0",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            },
+                            {
+                              "id": "f0f5008b",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "Choosing the Right University: Why “Best-Fit” Matters More Than “Best-Ranked”",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#0C1024",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 18,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "700",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": 1.3,
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": -0.3,
+                                  "sizes": []
+                                },
+                                "_margin": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "14",
+                                  "left": "0",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            },
+                            {
+                              "id": "f0f5008c",
+                              "elType": "widget",
+                              "settings": {
+                                "text": "Read article →",
+                                "link": {
+                                  "url": "article.html?a=best-fit",
+                                  "is_external": "",
+                                  "nofollow": ""
+                                },
+                                "align": "left",
+                                "background_color": "transparent",
+                                "button_text_color": "#0000A8",
+                                "border_radius": {
+                                  "unit": "px",
+                                  "top": "44",
+                                  "right": "44",
+                                  "bottom": "44",
+                                  "left": "44",
+                                  "isLinked": true
+                                },
+                                "text_padding": {
+                                  "unit": "px",
+                                  "top": "16",
+                                  "right": "30",
+                                  "bottom": "16",
+                                  "left": "30",
+                                  "isLinked": false
+                                },
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 14,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "700"
+                              },
+                              "elements": [],
+                              "widgetType": "button"
+                            }
+                          ],
+                          "isInner": false
+                        }
+                      ],
+                      "isInner": true
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "f0f50097",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": 33.333,
+                    "background_background": "classic",
+                    "background_color": "#ffffff",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#ECEEF6",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "20",
+                      "bottom": "20",
+                      "left": "20",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f50091",
+                      "elType": "section",
+                      "settings": {
+                        "layout": "full_width",
+                        "content_width": "full",
+                        "background_background": "classic",
+                        "background_image": {
+                          "url": "https://www.afexhub.co.ke/backup2026/wp-content/uploads/2026/05/511.jpg",
+                          "id": ""
+                        },
+                        "background_size": "cover",
+                        "background_position": "center center",
+                        "min_height": {
+                          "unit": "px",
+                          "size": 180,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "f0f50090",
+                          "elType": "column",
+                          "settings": {
+                            "_column_size": 100,
+                            "_inline_size": null
+                          },
+                          "elements": [],
+                          "isInner": false
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "f0f50096",
+                      "elType": "section",
+                      "settings": {
+                        "layout": "full_width",
+                        "content_width": "full",
+                        "padding": {
+                          "unit": "px",
+                          "top": "22",
+                          "right": "22",
+                          "bottom": "22",
+                          "left": "22",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "f0f50095",
+                          "elType": "column",
+                          "settings": {
+                            "_column_size": 100,
+                            "_inline_size": null
+                          },
+                          "elements": [
+                            {
+                              "id": "f0f50092",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "February 10, 2026",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#9BA0B8",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 13,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "600",
+                                "_margin": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "10",
+                                  "left": "0",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            },
+                            {
+                              "id": "f0f50093",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "When Should You Start Preparing for University Applications?",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#0C1024",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 18,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "700",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": 1.3,
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": -0.3,
+                                  "sizes": []
+                                },
+                                "_margin": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "14",
+                                  "left": "0",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            },
+                            {
+                              "id": "f0f50094",
+                              "elType": "widget",
+                              "settings": {
+                                "text": "Read article →",
+                                "link": {
+                                  "url": "article.html?a=when-to-start",
+                                  "is_external": "",
+                                  "nofollow": ""
+                                },
+                                "align": "left",
+                                "background_color": "transparent",
+                                "button_text_color": "#0000A8",
+                                "border_radius": {
+                                  "unit": "px",
+                                  "top": "44",
+                                  "right": "44",
+                                  "bottom": "44",
+                                  "left": "44",
+                                  "isLinked": true
+                                },
+                                "text_padding": {
+                                  "unit": "px",
+                                  "top": "16",
+                                  "right": "30",
+                                  "bottom": "16",
+                                  "left": "30",
+                                  "isLinked": false
+                                },
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 14,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "700"
+                              },
+                              "elements": [],
+                              "widgetType": "button"
+                            }
+                          ],
+                          "isInner": false
+                        }
+                      ],
+                      "isInner": true
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "f0f5009f",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": 33.333,
+                    "background_background": "classic",
+                    "background_color": "#ffffff",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#ECEEF6",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "20",
+                      "bottom": "20",
+                      "left": "20",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f0f50099",
+                      "elType": "section",
+                      "settings": {
+                        "layout": "full_width",
+                        "content_width": "full",
+                        "background_background": "classic",
+                        "background_image": {
+                          "url": "https://www.afexhub.co.ke/backup2026/wp-content/uploads/2026/05/511.jpg",
+                          "id": ""
+                        },
+                        "background_size": "cover",
+                        "background_position": "center center",
+                        "min_height": {
+                          "unit": "px",
+                          "size": 180,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "f0f50098",
+                          "elType": "column",
+                          "settings": {
+                            "_column_size": 100,
+                            "_inline_size": null
+                          },
+                          "elements": [],
+                          "isInner": false
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "f0f5009e",
+                      "elType": "section",
+                      "settings": {
+                        "layout": "full_width",
+                        "content_width": "full",
+                        "padding": {
+                          "unit": "px",
+                          "top": "22",
+                          "right": "22",
+                          "bottom": "22",
+                          "left": "22",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "f0f5009d",
+                          "elType": "column",
+                          "settings": {
+                            "_column_size": 100,
+                            "_inline_size": null
+                          },
+                          "elements": [
+                            {
+                              "id": "f0f5009a",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "February 9, 2026",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#9BA0B8",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 13,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "600",
+                                "_margin": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "10",
+                                  "left": "0",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            },
+                            {
+                              "id": "f0f5009b",
+                              "elType": "widget",
+                              "settings": {
+                                "title": "University Applications Are No Longer About Grades Alone",
+                                "header_size": "div",
+                                "align": "left",
+                                "title_color": "#0C1024",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 18,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "700",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": 1.3,
+                                  "sizes": []
+                                },
+                                "typography_letter_spacing": {
+                                  "unit": "px",
+                                  "size": -0.3,
+                                  "sizes": []
+                                },
+                                "_margin": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "14",
+                                  "left": "0",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "heading"
+                            },
+                            {
+                              "id": "f0f5009c",
+                              "elType": "widget",
+                              "settings": {
+                                "text": "Read article →",
+                                "link": {
+                                  "url": "article.html?a=beyond-grades",
+                                  "is_external": "",
+                                  "nofollow": ""
+                                },
+                                "align": "left",
+                                "background_color": "transparent",
+                                "button_text_color": "#0000A8",
+                                "border_radius": {
+                                  "unit": "px",
+                                  "top": "44",
+                                  "right": "44",
+                                  "bottom": "44",
+                                  "left": "44",
+                                  "isLinked": true
+                                },
+                                "text_padding": {
+                                  "unit": "px",
+                                  "top": "16",
+                                  "right": "30",
+                                  "bottom": "16",
+                                  "left": "30",
+                                  "isLinked": false
+                                },
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 14,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "700"
+                              },
+                              "elements": [],
+                              "widgetType": "button"
+                            }
+                          ],
+                          "isInner": false
+                        }
+                      ],
+                      "isInner": true
+                    }
+                  ],
+                  "isInner": false
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "f0f500a7",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 1240,
+          "sizes": []
+        },
+        "background_color": "#ffffff",
+        "background_background": "classic",
+        "padding": {
+          "unit": "px",
+          "top": "30",
+          "right": "32",
+          "bottom": "90",
+          "left": "32",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "f0f500a6",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null,
+            "background_background": "classic",
+            "background_color": "#0000A8",
+            "border_radius": {
+              "unit": "px",
+              "top": "32",
+              "right": "32",
+              "bottom": "32",
+              "left": "32",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "74",
+              "right": "60",
+              "bottom": "74",
+              "left": "60",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "f0f500a3",
+              "elType": "widget",
+              "settings": {
+                "title": "Ready to build your admissions strategy?",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#fff",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 46,
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.05,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1.4,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f500a4",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Book a strategic consultation and let us map the path from where you are to where you want to be.</p>",
+                "text_color": "#C8CBEA",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "32",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "f0f500a5",
+              "elType": "widget",
+              "settings": {
+                "text": "Book a Consultation",
+                "link": {
+                  "url": "consultation.html",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "align": "center",
+                "background_color": "#C7FE11",
+                "button_text_color": "#0C1024",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "44",
+                  "right": "44",
+                  "bottom": "44",
+                  "left": "44",
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "30",
+                  "bottom": "16",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 17,
+                  "sizes": []
+                },
+                "typography_font_weight": "800"
+              },
+              "elements": [],
+              "widgetType": "button"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "f0f500b5",
+      "elType": "section",
+      "settings": {
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 1240,
+          "sizes": []
+        },
+        "background_color": "#05084F",
+        "background_background": "classic",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "32",
+          "bottom": "40",
+          "left": "32",
+          "isLinked": false
+        },
+        "gap": "wide"
+      },
+      "elements": [
+        {
+          "id": "f0f500ab",
+          "elType": "column",
+          "settings": {
+            "_column_size": 40,
+            "_inline_size": 38
+          },
+          "elements": [
+            {
+              "id": "f0f500a8",
+              "elType": "widget",
+              "settings": {
+                "title": "AFEX Hub",
+                "header_size": "div",
+                "align": "left",
+                "title_color": "#fff",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 21,
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "18",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f500a9",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Kenya's premier university admissions &amp; SAT strategy firm — guiding East African students to world-class universities since 2018.</p>",
+                "text_color": "#B7BBE0",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "f0f500aa",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>+254 704 904 500<br>info.kenya@afexhub.co.ke<br>Nairobi, Kenya</p>",
+                "text_color": "#E3E6F5",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.9,
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "f0f500ae",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "_inline_size": 20.6
+          },
+          "elements": [
+            {
+              "id": "f0f500ac",
+              "elType": "widget",
+              "settings": {
+                "title": "STUDENTS",
+                "header_size": "div",
+                "align": "left",
+                "title_color": "#C7FE11",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.5,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "18",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f500ad",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Overview<br>Admissions Strategy<br>SAT Programme<br>Consultation<br>Results</p>",
+                "text_color": "#B7BBE0",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.2,
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "f0f500b1",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "_inline_size": 20.6
+          },
+          "elements": [
+            {
+              "id": "f0f500af",
+              "elType": "widget",
+              "settings": {
+                "title": "PARENTS",
+                "header_size": "div",
+                "align": "left",
+                "title_color": "#C7FE11",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.5,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "18",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f500b0",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Overview<br>How It Works<br>Pricing<br>Results<br>FAQs</p>",
+                "text_color": "#B7BBE0",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.2,
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "f0f500b4",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "_inline_size": 20.6
+          },
+          "elements": [
+            {
+              "id": "f0f500b2",
+              "elType": "widget",
+              "settings": {
+                "title": "ABOUT &amp; APPLY",
+                "header_size": "div",
+                "align": "left",
+                "title_color": "#C7FE11",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.5,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "18",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "f0f500b3",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Our Mission<br>Our Method<br>Why AFEX Hub<br>University Application<br>Contact</p>",
+                "text_color": "#B7BBE0",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2.2,
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes",
+    "template": "elementor_canvas",
+    "background_background": "classic",
+    "background_color": "#ffffff"
+  },
+  "version": "0.4",
+  "title": "AFEX Hub — Home",
+  "type": "page"
+}
